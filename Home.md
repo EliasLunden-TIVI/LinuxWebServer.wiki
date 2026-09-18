@@ -4,10 +4,12 @@
 - **VMware** workstation pro
 - Käyttöjärjestelmä on asennettu Suomeksi. Se käyttää suomen kalenteriaikaa.
 
+- **NGINX** palvelin
+
 # NGINX-palvelimen asennus
 
 >[!NOTE]
-> Asennusprosessi toteutetaan **komentokehoitteen** kautta `root`-tunnuksella.
+> Asennusprosessi toteutetaan **komentokehotteen** kautta `root`-tunnuksella.
 
 **Ensiksi käyttäjän täytyy olla `su`-tilassa (Superuser)**
 
@@ -36,3 +38,50 @@ apt update
 
 >[!WARNING]
 > Kaikki tulevat komennot suoritetaan `root`-käyttäjänä ellei erikseen mainittu.
+
+**Seuraavaksi asennamme NGINX-palvelun virtuaalikoneelle**
+
+Asennus onnistuu seuraavalla komennolla:
+
+
+```SHELL
+apt install nginx
+```
+>[!NOTE]
+> Jos asennus ei onnistu tällä komenolla, aja seuraava `get` komento: 
+
+```SHELL 
+apt-get install nginx
+```
+
+**Tämän jälkeen NGINX plavelu käynnistetään seuraavalla komennolla:**
+
+```SHELL
+systemctl start nginx
+```
+
+>[!TIP]
+> komentokehote ei ilmoita käynnistyksestä erikseen!
+
+**Voit tarkistaa että NGINX on päällä kirjoittamalla `locahost` hakuselaimeen virtuaalikoneella.**
+
+Sivun pitäisi avautua seuraavan näköiseksi:
+
+<img width="1118" height="484" alt="image" src="https://github.com/user-attachments/assets/c2f3ce13-90b3-4acc-ba3e-c04b278fa808" />
+
+_Jos näet tämän sivut olet asentanut NGINX palvelun oikein._
+
+>[!TIP]
+> Linux-komennot noudattavat seuraavaa järjestystä: `ohjelma` - `verbi` - `objekti` ESIM: `systemctl start nginx`
+
+ # NGINX palvelun komennot:
+
+Alla on lista tärkeistä NGINX-komennoista:
+
+| Komento | Käyttötarkoitus|
+|---|---|
+| `systemctl enable [Palvelu]`| Tekee palvelusta automaattisesti käynnistyvän|
+| `systemctl start [Palvelu]` | Käynnistää palvelun tai ohjelman |
+| `systemctl stop [Palvelu]` | Sammuttaa / pysäyttää palvelun tai ohjelman |
+| `systemctl restart [Palvelu]`| Käynistää palvelun tai ohjelman uudelleen |
+| `systemctl status [Palvelu]` | Näyttää palvelun tai ohjelman tilan |
