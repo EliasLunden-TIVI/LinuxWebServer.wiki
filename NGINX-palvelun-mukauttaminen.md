@@ -15,13 +15,15 @@ cd /etc/nginx
 
 Nyt olemme NGINX kansiossa. Voit nyt muokata tarvittavia ominaisuuksia, kuten aktiivisia sivuja.
 
-**Default-sivun muokkaaminen**
+**Default-tietojen muokkaaminen**
 
 ```SHELL
 cd /etc/nginx/sites-enabled
-cat default
+nano default
 
 ```
+
+- Default tiedostosta voi muokata esim. verkkopalvelun porttia, [Default = 80]
 
 >[!TIP]
 > `cat` komennolla voi lukea tiedoston sisällön. `nano` komennolla voi muokata tiedoston sisältöä.
