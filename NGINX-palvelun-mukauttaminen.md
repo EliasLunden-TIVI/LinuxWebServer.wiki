@@ -24,4 +24,4 @@ cat default
 ```
 
 >[!TIP]
-> `cat` komennolla voi lukea tiedoston sisällön.
+> `cat` komennolla voi lukea tiedoston sisällön. `nano` komennolla voi muokata tiedoston sisältöä.
