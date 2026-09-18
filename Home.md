@@ -85,3 +85,11 @@ Alla on lista tärkeistä NGINX-komennoista:
 | `systemctl stop [Palvelu]` | Sammuttaa / pysäyttää palvelun tai ohjelman |
 | `systemctl restart [Palvelu]`| Käynistää palvelun tai ohjelman uudelleen |
 | `systemctl status [Palvelu]` | Näyttää palvelun tai ohjelman tilan |
+
+Jos käyynistymiskokemmnon antamisen jälkeen ruudulle ei tule virheilmoituksia, palvelin on lähtenyt onnistuneesti käyntiin.
+
+Voit tarkistaa tarkemmin palvelun tiedot seuraavalla komennolla:
+``` SHELL
+systemctl status nginx
+```
+Palvelimen verkkotoiminnan saa tarkistettua kirjoittamalla `localhost` selaimen osoitteeksi tai [`http://127.0.01`](http://127.0.01)
