@@ -5,6 +5,7 @@
 - Käyttöjärjestelmä on asennettu Suomeksi. Se käyttää suomen kalenteriaikaa.
 
 - **NGINX** palvelin
+- **Webmin**
 
 # NGINX-palvelimen asennus
 
